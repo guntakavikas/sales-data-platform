@@ -1,0 +1,11 @@
+[
+  {"store": "Store A", "product": "Laptop", "price": 800, "qty": 2},
+  {"store": "Store A", "product": "Mouse", "price": 25, "qty": 4},
+  {"store": "Store B", "product": "Keyboard", "price": 45, "qty": 3},
+  {"store": "Store B", "product": "Monitor", "price": 200, "qty": 2},
+  {"store": "Store C", "product": "Laptop", "price": 750, "qty": 1},
+  {"store": "Store C", "product": "Desk Lamp", "price": 30, "qty": 5},
+  {"store": "Store D", "product": "Chair", "price": null, "qty": 2},
+  {"store": "Store D", "product": "Desk", "price": 150, "qty": null},
+  {"store": "Store E", "product": "USB Cable", "price": 10, "qty": 10}
+]

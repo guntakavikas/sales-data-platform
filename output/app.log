@@ -1,0 +1,12 @@
+2026-04-09 00:06:08,677 - __main__ - INFO - Starting sales data processing pipeline.
+2026-04-09 00:06:08,686 - app.database - INFO - Database initialized and tables created if they did not exist.
+2026-04-09 00:06:08,687 - app.ingestion - INFO - Loaded 9 records from data/sales_input.json
+2026-04-09 00:06:08,690 - app.processor - WARNING - Rejected record: {'store': 'Store D', 'product': 'Chair', 'price': None, 'qty': 2} | Reason: Price is null
+2026-04-09 00:06:08,690 - app.processor - WARNING - Rejected record: {'store': 'Store D', 'product': 'Desk', 'price': 150, 'qty': None} | Reason: Quantity is null
+2026-04-09 00:06:08,691 - app.processor - INFO - Records processed: 9
+2026-04-09 00:06:08,691 - app.processor - INFO - Valid records: 7
+2026-04-09 00:06:08,693 - app.processor - INFO - Rejected records: 2
+2026-04-09 00:06:08,696 - app.processor - INFO - Unique stores: ['Store A', 'Store B', 'Store C', 'Store E']
+2026-04-09 00:06:08,709 - app.database - INFO - DB insert complete. Inserted 7 records.
+2026-04-09 00:06:08,715 - app.reporting - INFO - Report saved to output/sales_report.txt
+2026-04-09 00:06:08,715 - __main__ - INFO - Pipeline completed successfully.

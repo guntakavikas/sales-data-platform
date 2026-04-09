@@ -1,0 +1,9 @@
+Sales Report
+============
+
+Total Sales Per Store
+---------------------
+Store A: 1700.00
+Store B: 535.00
+Store C: 900.00
+Store E: 100.00
